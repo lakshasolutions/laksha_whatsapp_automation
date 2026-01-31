@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: n8n
+    env: docker
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: N8N_HOST
+        value: laksha-whatsapp-automation.onrender.com
+      - key: N8N_PROTOCOL
+        value: https
+      - key: WEBHOOK_URL
+        value: https://laksha-whatsapp-automation.onrender.com/
+      - key: N8N_EDITOR_BASE_URL
+        value: https://laksha-whatsapp-automation.onrender.com/
+      - key: N8N_ENCRYPTION_KEY
+        generateValue: true
+      - key: TZ
+        value: Asia/Kolkata
